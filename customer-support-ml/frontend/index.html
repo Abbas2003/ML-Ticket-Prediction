@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Support Ticket Classifier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+
+  <header class="app-header">
+    <h1>AI-Powered Customer Support Ticket Classification System</h1>
+    <p>Predict ticket type instantly using machine learning.</p>
+    <a class="link-button" href="/analytics-page">Open Analytics Page</a>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Predict Ticket Type</h2>
+      <form id="predictForm">
+        <label for="subject">Ticket Subject</label>
+        <input type="text" id="subject" placeholder="Example: Unable to login" required />
+
+        <label for="description">Ticket Description</label>
+        <textarea id="description" rows="6" placeholder="Describe the issue in detail..." required></textarea>
+
+        <button type="submit">Predict</button>
+      </form>
+
+      <div id="predictionResult" class="result-box hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>Ticket History</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Subject</th>
+              <th>Description</th>
+              <th>Predicted Type</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody id="ticketsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
